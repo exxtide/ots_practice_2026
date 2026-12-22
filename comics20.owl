@@ -1,0 +1,305 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://example.org/comics20#"
+     xml:base="https://example.org/comics20"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:comics20="https://example.org/comics20#">
+    <owl:Ontology rdf:about="https://example.org/comics20"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/comics20#возглавляет -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/comics20#возглавляет">
+        <rdfs:subPropertyOf rdf:resource="https://example.org/comics20#состоит_в"/>
+        <rdfs:domain rdf:resource="https://example.org/comics20#Персонаж"/>
+        <rdfs:range rdf:resource="https://example.org/comics20#Команда"/>
+        <rdfs:label xml:lang="ru">возглавляет</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/comics20#обладает -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/comics20#обладает">
+        <rdfs:domain rdf:resource="https://example.org/comics20#Персонаж"/>
+        <rdfs:range rdf:resource="https://example.org/comics20#Способность"/>
+        <rdfs:label xml:lang="ru">обладает</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/comics20#противостоит -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/comics20#противостоит">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/comics20#Персонаж"/>
+        <rdfs:range rdf:resource="https://example.org/comics20#Персонаж"/>
+        <rdfs:label xml:lang="ru">противостоит</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/comics20#состоит_в -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/comics20#состоит_в">
+        <rdfs:domain rdf:resource="https://example.org/comics20#Персонаж"/>
+        <rdfs:range rdf:resource="https://example.org/comics20#Команда"/>
+        <rdfs:label xml:lang="ru">состоит в</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/comics20#настоящее_имя -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/comics20#настоящее_имя">
+        <rdfs:domain rdf:resource="https://example.org/comics20#Персонаж"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="ru">настоящее имя</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/comics20#Герой -->
+
+    <owl:Class rdf:about="https://example.org/comics20#Герой">
+        <rdfs:subClassOf rdf:resource="https://example.org/comics20#Персонаж"/>
+        <rdfs:label xml:lang="ru">Герой</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/comics20#Злодей -->
+
+    <owl:Class rdf:about="https://example.org/comics20#Злодей">
+        <rdfs:subClassOf rdf:resource="https://example.org/comics20#Персонаж"/>
+        <rdfs:label xml:lang="ru">Злодей</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/comics20#Команда -->
+
+    <owl:Class rdf:about="https://example.org/comics20#Команда">
+        <rdfs:label xml:lang="ru">Команда</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/comics20#Команда_героев -->
+
+    <owl:Class rdf:about="https://example.org/comics20#Команда_героев">
+        <rdfs:subClassOf rdf:resource="https://example.org/comics20#Команда"/>
+        <rdfs:label xml:lang="ru">Команда героев</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/comics20#Команда_злодеев -->
+
+    <owl:Class rdf:about="https://example.org/comics20#Команда_злодеев">
+        <rdfs:subClassOf rdf:resource="https://example.org/comics20#Команда"/>
+        <rdfs:label xml:lang="ru">Команда злодеев</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/comics20#Персонаж -->
+
+    <owl:Class rdf:about="https://example.org/comics20#Персонаж">
+        <rdfs:label xml:lang="ru">Персонаж</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/comics20#Психическая_способность -->
+
+    <owl:Class rdf:about="https://example.org/comics20#Психическая_способность">
+        <rdfs:subClassOf rdf:resource="https://example.org/comics20#Способность"/>
+        <rdfs:label xml:lang="ru">Психическая способность</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/comics20#Способность -->
+
+    <owl:Class rdf:about="https://example.org/comics20#Способность">
+        <rdfs:label xml:lang="ru">Способность</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/comics20#Физическая_способность -->
+
+    <owl:Class rdf:about="https://example.org/comics20#Физическая_способность">
+        <rdfs:subClassOf rdf:resource="https://example.org/comics20#Способность"/>
+        <rdfs:label xml:lang="ru">Физическая способность</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/comics20#Энергетическая_способность -->
+
+    <owl:Class rdf:about="https://example.org/comics20#Энергетическая_способность">
+        <rdfs:subClassOf rdf:resource="https://example.org/comics20#Способность"/>
+        <rdfs:label xml:lang="ru">Энергетическая способность</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/comics20#Затмение -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/comics20#Затмение">
+        <rdf:type rdf:resource="https://example.org/comics20#Злодей"/>
+        <возглавляет rdf:resource="https://example.org/comics20#Сумрак"/>
+        <обладает rdf:resource="https://example.org/comics20#Поглощение_энергии"/>
+        <состоит_в rdf:resource="https://example.org/comics20#Сумрак"/>
+        <настоящее_имя rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Лев Зимин</настоящее_имя>
+        <rdfs:label xml:lang="ru">Затмение</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/comics20#Искра -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/comics20#Искра">
+        <rdf:type rdf:resource="https://example.org/comics20#Герой"/>
+        <возглавляет rdf:resource="https://example.org/comics20#Рассвет"/>
+        <обладает rdf:resource="https://example.org/comics20#Световой_щит"/>
+        <противостоит rdf:resource="https://example.org/comics20#Затмение"/>
+        <состоит_в rdf:resource="https://example.org/comics20#Рассвет"/>
+        <настоящее_имя rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Вера Орлова</настоящее_имя>
+        <rdfs:label xml:lang="ru">Искра</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/comics20#Морок -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/comics20#Морок">
+        <rdf:type rdf:resource="https://example.org/comics20#Злодей"/>
+        <обладает rdf:resource="https://example.org/comics20#Телепатия"/>
+        <состоит_в rdf:resource="https://example.org/comics20#Сумрак"/>
+        <настоящее_имя rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ян Ветров</настоящее_имя>
+        <rdfs:label xml:lang="ru">Морок</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/comics20#Поглощение_энергии -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/comics20#Поглощение_энергии">
+        <rdf:type rdf:resource="https://example.org/comics20#Энергетическая_способность"/>
+        <rdfs:label xml:lang="ru">Поглощение энергии</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/comics20#Рассвет -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/comics20#Рассвет">
+        <rdf:type rdf:resource="https://example.org/comics20#Команда_героев"/>
+        <rdfs:label xml:lang="ru">Рассвет</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/comics20#Сверхсила -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/comics20#Сверхсила">
+        <rdf:type rdf:resource="https://example.org/comics20#Физическая_способность"/>
+        <rdfs:label xml:lang="ru">Сверхсила</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/comics20#Световой_щит -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/comics20#Световой_щит">
+        <rdf:type rdf:resource="https://example.org/comics20#Энергетическая_способность"/>
+        <rdfs:label xml:lang="ru">Световой щит</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/comics20#Сумрак -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/comics20#Сумрак">
+        <rdf:type rdf:resource="https://example.org/comics20#Команда_злодеев"/>
+        <rdfs:label xml:lang="ru">Сумрак</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/comics20#Телепатия -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/comics20#Телепатия">
+        <rdf:type rdf:resource="https://example.org/comics20#Психическая_способность"/>
+        <rdfs:label xml:lang="ru">Телепатия</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/comics20#Утёс -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/comics20#Утёс">
+        <rdf:type rdf:resource="https://example.org/comics20#Герой"/>
+        <обладает rdf:resource="https://example.org/comics20#Сверхсила"/>
+        <противостоит rdf:resource="https://example.org/comics20#Морок"/>
+        <состоит_в rdf:resource="https://example.org/comics20#Рассвет"/>
+        <настоящее_имя rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Марк Волков</настоящее_имя>
+        <rdfs:label xml:lang="ru">Утёс</rdfs:label>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi -->
+

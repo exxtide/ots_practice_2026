@@ -1,0 +1,400 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://example.org/devteam.owl#"
+     xml:base="https://example.org/devteam.owl"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:devteam="https://example.org/devteam.owl#">
+    <owl:Ontology rdf:about="https://example.org/devteam.owl"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/devteam.owl#разрабатывает -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/devteam.owl#разрабатывает">
+        <rdfs:domain rdf:resource="https://example.org/devteam.owl#Разработчик"/>
+        <rdfs:range rdf:resource="https://example.org/devteam.owl#Модуль"/>
+        <rdfs:label xml:lang="ru">разрабатывает</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/devteam.owl#соавтор -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/devteam.owl#соавтор">
+        <rdfs:domain rdf:resource="https://example.org/devteam.owl#Разработчик"/>
+        <rdfs:range rdf:resource="https://example.org/devteam.owl#Разработчик"/>
+        <rdfs:label xml:lang="ru">соавтор</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/devteam.owl#содержит -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/devteam.owl#содержит">
+        <rdfs:domain rdf:resource="https://example.org/devteam.owl#Проект"/>
+        <rdfs:range rdf:resource="https://example.org/devteam.owl#Модуль"/>
+        <rdfs:label xml:lang="ru">содержит</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/devteam.owl#участвуетВ -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/devteam.owl#участвуетВ">
+        <rdfs:domain rdf:resource="https://example.org/devteam.owl#Разработчик"/>
+        <rdfs:range rdf:resource="https://example.org/devteam.owl#Проект"/>
+        <rdfs:label xml:lang="ru">участвуетВ</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/devteam.owl#имяПроекта -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/devteam.owl#имяПроекта">
+        <rdfs:domain rdf:resource="https://example.org/devteam.owl#Проект"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="ru">имяПроекта</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/devteam.owl#имяРазработчика -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/devteam.owl#имяРазработчика">
+        <rdfs:domain rdf:resource="https://example.org/devteam.owl#Разработчик"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="ru">имяРазработчика</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/devteam.owl#название -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/devteam.owl#название">
+        <rdfs:domain rdf:resource="https://example.org/devteam.owl#Модуль"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="ru">название</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/devteam.owl#Модуль -->
+
+    <owl:Class rdf:about="https://example.org/devteam.owl#Модуль">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label xml:lang="ru">Модуль</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/devteam.owl#Проект -->
+
+    <owl:Class rdf:about="https://example.org/devteam.owl#Проект">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label xml:lang="ru">Проект</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/devteam.owl#Разработчик -->
+
+    <owl:Class rdf:about="https://example.org/devteam.owl#Разработчик">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label xml:lang="ru">Разработчик</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/devteam.owl#Анна -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/devteam.owl#Анна">
+        <rdf:type rdf:resource="https://example.org/devteam.owl#Разработчик"/>
+        <разрабатывает rdf:resource="https://example.org/devteam.owl#Корзина"/>
+        <имяРазработчика rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Анна</имяРазработчика>
+        <rdfs:label xml:lang="ru">Анна</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/devteam.owl#Борис -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/devteam.owl#Борис">
+        <rdf:type rdf:resource="https://example.org/devteam.owl#Разработчик"/>
+        <разрабатывает rdf:resource="https://example.org/devteam.owl#Корзина"/>
+        <имяРазработчика rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Борис</имяРазработчика>
+        <rdfs:label xml:lang="ru">Борис</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/devteam.owl#Вера -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/devteam.owl#Вера">
+        <rdf:type rdf:resource="https://example.org/devteam.owl#Разработчик"/>
+        <разрабатывает rdf:resource="https://example.org/devteam.owl#Поиск"/>
+        <имяРазработчика rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Вера</имяРазработчика>
+        <rdfs:label xml:lang="ru">Вера</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/devteam.owl#Каталог -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/devteam.owl#Каталог">
+        <rdf:type rdf:resource="https://example.org/devteam.owl#Проект"/>
+        <содержит rdf:resource="https://example.org/devteam.owl#Поиск"/>
+        <имяПроекта rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Каталог книг</имяПроекта>
+        <rdfs:label xml:lang="ru">Каталог</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/devteam.owl#Корзина -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/devteam.owl#Корзина">
+        <rdf:type rdf:resource="https://example.org/devteam.owl#Модуль"/>
+        <название rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Корзина</название>
+        <rdfs:label xml:lang="ru">Корзина</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/devteam.owl#Магазин -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/devteam.owl#Магазин">
+        <rdf:type rdf:resource="https://example.org/devteam.owl#Проект"/>
+        <содержит rdf:resource="https://example.org/devteam.owl#Корзина"/>
+        <имяПроекта rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Интернет-магазин</имяПроекта>
+        <rdfs:label xml:lang="ru">Магазин</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/devteam.owl#Поиск -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/devteam.owl#Поиск">
+        <rdf:type rdf:resource="https://example.org/devteam.owl#Модуль"/>
+        <название rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Поиск</название>
+        <rdfs:label xml:lang="ru">Поиск</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/devteam.owl#Модуль"/>
+            <rdf:Description rdf:about="https://example.org/devteam.owl#Проект"/>
+            <rdf:Description rdf:about="https://example.org/devteam.owl#Разработчик"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/devteam.owl#Анна"/>
+            <rdf:Description rdf:about="https://example.org/devteam.owl#Борис"/>
+            <rdf:Description rdf:about="https://example.org/devteam.owl#Вера"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/devteam.owl#Каталог"/>
+            <rdf:Description rdf:about="https://example.org/devteam.owl#Магазин"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://example.org/devteam.owl#Корзина"/>
+            <rdf:Description rdf:about="https://example.org/devteam.owl#Поиск"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="urn:swrl#x">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#c">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#y">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#p">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PeerRule</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="https://example.org/devteam.owl#разрабатывает"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#x"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="https://example.org/devteam.owl#разрабатывает"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#y"/>
+                                <swrl:argument2 rdf:resource="urn:swrl#c"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl#x"/>
+                                        <swrl:argument2 rdf:resource="urn:swrl#y"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="https://example.org/devteam.owl#соавтор"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#x"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#y"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ProjectRule</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="https://example.org/devteam.owl#разрабатывает"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#x"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="https://example.org/devteam.owl#содержит"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#p"/>
+                                <swrl:argument2 rdf:resource="urn:swrl#c"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="https://example.org/devteam.owl#участвуетВ"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#x"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#p"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi -->
+
